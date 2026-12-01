@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0f14"/><stop offset="100%" stop-color="#0f1f36"/></linearGradient></defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/><rect x="24" y="24" width="1152" height="192" rx="12" fill="none" stroke="#273549" stroke-width="1.5"/>
+  <rect x="900" y="120" width="28" height="60" rx="4" fill="#3b82f6"/><rect x="944" y="85" width="28" height="95" rx="4" fill="#3b82f6"/>
+  <rect x="988" y="105" width="28" height="75" rx="4" fill="#22c55e"/><rect x="1032" y="65" width="28" height="115" rx="4" fill="#3b82f6"/>
+  <rect x="1076" y="95" width="28" height="85" rx="4" fill="#f59e0b"/>
+  <text x="64" y="96" font-family="Inter, Segoe UI, sans-serif" font-size="44" font-weight="800" fill="#e6eef7">DataPilot</text>
+  <text x="64" y="148" font-family="Inter, Segoe UI, sans-serif" font-size="20" fill="#94a3b8">Autonomous AI Data Analysis · Profiling · Read-Only NL2SQL · Sandboxed Python</text>
+  <text x="64" y="182" font-family="JetBrains Mono, monospace" font-size="14" fill="#3b82f6">CSV / Excel / Parquet · SciPy Stat Tests · Anomaly Detection · Reproducible Reports</text>
+</svg>
